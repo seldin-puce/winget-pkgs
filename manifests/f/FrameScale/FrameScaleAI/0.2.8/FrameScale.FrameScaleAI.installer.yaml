@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: FrameScale.FrameScaleAI
+PackageVersion: 0.2.8
+InstallerLocale: en-US
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+ProductCode: FrameScale AI
+ReleaseDate: 2027-01-02
+AppsAndFeaturesEntries:
+- DisplayName: FrameScale AI
+  Publisher: FrameScale AI
+  ProductCode: FrameScale AI
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\FrameScale AI'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/seldin-puce/framescale/releases/download/v0.2.8/FrameScale.AI_0.2.8_x64-setup.exe
+  InstallerSha256: B4C28AD699A21EBFC49071330C78DA1C889159C8AFF9EC73FD5A7F70C93E08D9
+ManifestType: installer
+ManifestVersion: 1.12.0
